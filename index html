@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leela Sravanthi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Hello, I'm G Leela Sravanthi</h1>
+    <h3>B.Tech Student | CSE - AI & ML</h3>
+    <p>Welcome to my personal portfolio website.</p>
+    <a href="#about" class="btn">Know More</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am G Leela Sravanthi from Gudivada.
+        I am currently pursuing B.Tech second year
+        in Computer Science and Engineering
+        (Artificial Intelligence and Machine Learning).
+        I am interested in programming, technology
+        and learning new skills.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>B.Tech - CSE (AI & ML)</h3>
+        <p>VKR, VNB & AGK Engineering College, Gudivada</p>
+        <p>Currently studying 2nd Year</p>
+    </div>
+    <div class="card">
+        <h3>Diploma - CME</h3>
+        <p>VKR, VNB & AGK Polytechnic College</p>
+    </div>
+    <div class="card">
+        <h3>10th Class</h3>
+        <p>NVVV Adarsha</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>MySQL</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A website to introduce myself, my education and skills.</p>
+    </div>
+    <div class="card">
+        <h3>CampusKart</h3>
+        <p>A student-focused project.</p>
+        <a href="https://campuskart-sravanthi.onrender.com"
+        target="_blank">View Project</a>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2>Achievements</h2>
+    <p>Learning new technologies and developing academic projects.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: Add your email address here</p>
+    <p>Location: Gudivada, Andhra Pradesh</p>
+    <a href="https://github.com/leelasravanthi2006-wq"
+    target="_blank">My GitHub</a>
+</section>
+
+<footer>
+    <p>© 2026 G Leela Sravanthi | My Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
